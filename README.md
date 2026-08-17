@@ -16,7 +16,7 @@ Welcome to my GitHub profile! I'm **Thomas**, a passionate Software Engineering 
 
 - 🎓 Studying **Software Engineering** at **Inatel (National Institute of Telecommunications)**  
 - 🧪 1 year as **QA Tester at Huawei** → Focused on **automated testing**, **agile** and **reliability**
-- 💼 Now at **LEVTY** as **Software Engineer Trainee** → Building internal tools & automating processes
+- 💼 Now at **LEVTY** as **Software Engineer** → Building internal tools & automating processes
 
 **Interests**:
 - Clean architecture & scalable systems  
