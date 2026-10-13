@@ -1,6 +1,6 @@
 ![typewriter](https://github.com/user-attachments/assets/caffa42e-5b42-4762-ad02-52fcf4094680)
 
-**Software Engineering Student at Inatel · QA Tester · Software Engineer Trainee at LEVTY**
+**Software Engineering Student at Inatel · QA Tester · Software Engineer at LEVTY**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thomas-victor/)
 
