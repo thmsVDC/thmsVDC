@@ -15,7 +15,7 @@ Software Engineer · Brazil
 
 ## About Me
 
-Software Engineer at **LEVTY**, working on software development, business process implementation, and automation.
+Software Engineer, working on software development, business process implementation, and automation.
 
 Previously worked in Quality Assurance at **Huawei**, gaining experience in automated testing, agile methodologies, and software reliability.
 
