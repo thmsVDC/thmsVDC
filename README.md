@@ -61,18 +61,6 @@ My interests include:
 | [Credit Risk Classification](https://github.com/thmsVDC/credit-risk-classification) | Machine learning experiment for credit risk classification. |
 | [Authentication Backend](https://github.com/thmsVDC/authentication-backend) | Modular authentication system exploring SOLID and design patterns. |
 
-
-## GitHub Activity
-
-<div align="center">
-
-<img height="165" src="./assets/stats.svg" alt="GitHub Stats" />
-
-<img height="165" src="./assets/top-langs.svg" alt="Top Languages" />
-
-</div>
-
-
 ## Contributions
 
 <div align="center">
