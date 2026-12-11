@@ -1,83 +1,84 @@
-![typewriter](https://github.com/user-attachments/assets/caffa42e-5b42-4762-ad02-52fcf4094680)
 
-**Software Engineering Student at Inatel · QA Tester · Software Engineer at LEVTY**
+<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thomas-victor/)
+# Thomas Victor
 
----
+<a href="https://github.com/DenverCoder1/readme-typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=B49A78&center=true&vCenter=true&width=650&lines=Software+Engineer+at+LEVTY;Backend+Development;Software+Architecture;Quality+Assurance+%26+Automation" alt="Typing SVG" />
+</a>
 
-## 👋 Hey there!
+Software Engineer · Brazil
 
-Welcome to my GitHub profile! I'm **Thomas**, a passionate Software Engineering student from Brazil, exploring the world of software development, testing, and automation.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thomas-victor/)
 
----
+</div>
 
-## 🚀 About Me
+## About Me
 
-- 🎓 Studying **Software Engineering** at **Inatel (National Institute of Telecommunications)**  
-- 🧪 1 year as **QA Tester at Huawei** → Focused on **automated testing**, **agile** and **reliability**
-- 💼 Now at **LEVTY** as **Software Engineer** → Building internal tools & automating processes
+Software Engineer at **LEVTY**, working on software development, business process implementation, and automation.
 
-**Interests**:
-- Clean architecture & scalable systems  
-- Quality assurance and E2E testing  
-- Clean, modular & maintainable code  
+Previously worked in Quality Assurance at **Huawei**, gaining experience in automated testing, agile methodologies, and software reliability.
 
----
+Software Engineering at the **National Institute of Telecommunications (Inatel)**.
 
-## 🛠️ Skills & Tools
+My interests include:
 
-### 🧠 Knowledge
-<p>
-  <img alt="GitHub Actions" title="GitHub Actions" src="https://img.shields.io/badge/-Github_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
-  <img alt="Git" title="Git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img alt="Python" title="Python" src="https://img.shields.io/badge/-Python-3773A2?style=flat-square&logo=python&logoColor=white" />
-  <img alt="JavaScript" title="JavaScript" src="https://img.shields.io/badge/-JavaScript-F0DB4F?style=flat-square&logo=javascript&logoColor=black" />
-  <img alt="TypeScript" title="TypeScript" src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-  <img alt="HTML5" title="HTML5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img alt="css" title="css" src="https://img.shields.io/badge/-CSS-3773A2?style=flat-square&logo=css&logoColor=white" />
-  <img alt="cplusplus" title="cplusplus" src="https://img.shields.io/badge/-C++-004482?style=flat-square&logo=cplusplus&logoColor=white" />
-</p>
+- Backend development and API design.
+- Software architecture and clean code.
+- Quality assurance and test automation.
+- Scalable and maintainable software solutions.
 
-### ⚙️ Frameworks & Tools
-<p>
-  <img alt="flask" title="flask" src="https://img.shields.io/badge/-Flask-3773A2?style=flat-square&logo=flask&logoColor=white" />
-  <img alt="fastapi" title="fastapi" src="https://img.shields.io/badge/-FastAPI-3773A2?style=flat-square&logo=fastapi&logoColor=white" />
-  <img alt="postman" title="postman" src="https://img.shields.io/badge/-Postman-F37036?style=flat-square&logo=postman&logoColor=white" />
-  <img alt="playwirght" title="playwright" src="https://img.shields.io/badge/-Playwright-2FAD33?style=flat-square&logo=playwright&logoColor=#E2574C" />
-</p>
+## Tech Stack
 
-### 🗄️ Databases
-<p>
-  <img alt="mysql" title="mysql" src="https://img.shields.io/badge/-MySQL-00618A?style=flat-square&logo=mysql&logoColor=white" />
-  <img alt="postgresql" title="postgresql" src="https://img.shields.io/badge/-PostgreSQL-00618A?style=flat-square&logo=postgresql&logoColor=white" />
-  <img alt="mongodb" title="mongodb" src="https://img.shields.io/badge/-MongoDB-3F9433?style=flat-square&logo=mongodb&logoColor=white" />
-  <img alt="elasticsearch" title="elasticsearch" src="https://img.shields.io/badge/-ElasticSearch-00618A?style=flat-square&logo=elasticsearch&logoColor=white" />
-</p>
+### Languages
 
----
+[![Languages](https://skillicons.dev/icons?i=python,js,ts,java,cpp,html,css)](https://skillicons.dev)
 
-## 📚 What You'll Find Here
+### Frameworks & Libraries
 
-- 🎓 Academic & personal projects  
-- 🔬 QA tools and test automation  
-- 🧪 Backend + API experiments  
-- 📈 Learning journeys and growth  
+[![Frameworks](https://skillicons.dev/icons?i=fastapi,flask,react,vue,sklearn)](https://skillicons.dev)
 
----
+### Databases
 
-## 📊 GitHub Stats
+[![Databases](https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis)](https://skillicons.dev)
 
-![Thomas' GitHub Stats](https://github-readme-stats.vercel.app/api?username=thmsVDC&show_icons=true&theme=gruvbox)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thmsVDC&layout=compact&theme=gruvbox)
+### Tools & DevOps
 
----
+[![Tools](https://skillicons.dev/icons?i=git,github,githubactions,docker,jenkins,postman)](https://skillicons.dev)
 
-## 🤝 Let's Connect
+### Additional Technologies
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/thomas-victor/)  
-- 📬 Open to collaborations, internships or a good tech talk!
+`SYDLE ONE` · `Playwright` · `pytest` · `SQLAlchemy` · `Pandas` · `NumPy`
 
----
+## Selected Projects
 
-> _"Programming is not just about writing code. It's about solving problems, designing systems, and thinking in patterns."_
+| Project | Description |
+| --- | --- |
+| [AI Image Detection](https://github.com/thmsVDC/ai-image-detection) | Undergraduate research on AI-generated image detection and ensemble strategies. |
+| [MentisTech](https://github.com/thmsVDC/mentistech) | Emotional well-being monitoring platform with machine learning. |
+| [FlagIt](https://github.com/thmsVDC/flagit) | Interactive web application with CI/CD, automated testing, and feature flags. |
+| [MoneyWise](https://github.com/thmsVDC/moneywise) | Full-stack personal finance management platform. |
+| [Credit Risk Classification](https://github.com/thmsVDC/credit-risk-classification) | Machine learning experiment for credit risk classification. |
+| [Authentication Backend](https://github.com/thmsVDC/authentication-backend) | Modular authentication system exploring SOLID and design patterns. |
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=thmsVDC&show_icons=true&hide_border=true&bg_color=00000000&title_color=B49A78&text_color=949494&icon_color=B49A78" alt="GitHub Stats" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thmsVDC&layout=compact&hide_border=true&bg_color=00000000&title_color=B49A78&text_color=949494" alt="Top Languages" />
+
+</div>
+
+## Contributions
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thmsVDC/thmsVDC/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thmsVDC/thmsVDC/output/github-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/thmsVDC/thmsVDC/output/github-snake.svg" />
+</picture>
+
+</div>
