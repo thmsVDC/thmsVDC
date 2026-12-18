@@ -48,7 +48,7 @@ My interests include:
 
 ### Additional Technologies
 
-`SYDLE ONE` · `Playwright` · `pytest` · `SQLAlchemy` · `Pandas` · `NumPy`
+`Playwright` · `pytest` · `SQLAlchemy` · `Pandas` · `NumPy`
 
 ## Selected Projects
 
